@@ -1,0 +1,136 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('assets/background.png') no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  font-size: 1.1em;
+  scroll-behavior: smooth;
+}
+
+header {
+  background: linear-gradient(135deg, rgba(30, 30, 47, 0.7), rgba(42, 42, 79, 0.7));
+  padding: 60px 20px;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeInDown 1s ease-out;
+}
+
+.header-content h4 {
+  font-size: clamp(2.8em, 6vw, 3.8em);
+  margin: 0;
+  color: #00ccff;
+  letter-spacing: 1px;
+}
+
+.header-content p {
+  font-size: clamp(1.2em, 2.5vw, 1.5em);
+  margin-top: 15px;
+  color: #e0e0e0;
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.1);
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  margin: 0 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #00ccff;
+  text-decoration: underline;
+}
+
+section {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 60px;
+  width: 100%;
+  box-sizing: border-box;
+  backdrop-filter: blur(4px);
+}
+
+h2 {
+  color: #ffffff;
+  font-size: 2.2em;
+  margin-bottom: 20px;
+}
+
+ul {
+  padding-left: 20px;
+  line-height: 1.8;
+  font-size: 1.1em;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(30, 30, 47, 0.85);
+  color: white;
+}
+
+a {
+  color: #00ccff;
+  text-decoration: underline;
+}
+
+.contact-box {
+  position: fixed;
+  bottom: 20px;
+  right: 20px; /* ✅ This places it bottom-right */
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 300px;
+  font-size: 1em;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.contact-box h2 {
+  margin-top: 0;
+  font-size: 1.4em;
+}
+
+.contact-box a {
+  color: #00ccff;
+  text-decoration: underline;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 30px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 10px 5px;
+  }
+
+  .contact-box {
+    bottom: 10px;
+    right: 10px;
+    max-width: 90%;
+    font-size: 0.95em;
+  }
+}
